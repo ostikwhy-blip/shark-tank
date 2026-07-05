@@ -11,7 +11,7 @@ Four sharks, four non-overlapping lenses: **money, market, execution, demand**. 
 
 ---
 
-## Shark 1 — Adrian "Margins" Apple — the Numbers Shark
+## Shark 1 — Adrian Apple — the Numbers Shark
 
 **Lens / obsession:** Unit economics. Does each transaction make money? Pricing, gross margin, CAC vs LTV, burn, path to profitability.
 

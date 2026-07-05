@@ -32,7 +32,7 @@ Look at the picture again. Those four aren't decoration — each one owns a **di
 
 | | Shark | Obsession | The question that ruins your day |
 |---|---|---|---|
-| 🧮 | **Adrian "Margins" Apple** | The money | *"You said 'healthy margins.' Give me the number. Gross, not gut feeling."* |
+| 🧮 | **Adrian Apple** | The money | *"You said 'healthy margins.' Give me the number. Gross, not gut feeling."* |
 | 🌍 | **Christine Curtain** | The market | *"What stops a bigger player from copying you in a weekend?"* |
 | 🚀 | **Dylan Duck** | The execution | *"Forget the vision — how do you get your first 100 customers? Name the channel."* |
 | ❤️‍🔥 | **Emily Egg** | The demand | *"Has anyone actually **paid** — or is the evidence so far just kind words?"* |
@@ -52,7 +52,7 @@ You pitch. Then, in a single reply, all four sharks come at you at once — one 
 
 Then the verdicts land, and they are ruthlessly clear — *"it depends" is banned:*
 
-> **Adrian "Margins" Apple — PASS.** Your CAC eats your first three months of revenue and you couldn't tell me the payback period. *What would change my mind:* one cohort showing payback under 90 days.
+> **Adrian Apple — PASS.** Your CAC eats your first three months of revenue and you couldn't tell me the payback period. *What would change my mind:* one cohort showing payback under 90 days.
 
 > **Emily Egg — INVEST.** Forty people paid before you built the thing — that's pull, not push. *What would make me pull out:* if month-two retention falls off a cliff.
 

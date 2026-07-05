@@ -13,7 +13,7 @@ Full persona voices, invest/pass triggers, and example questions: read `referenc
 
 | Shark | Lens | Owns |
 |---|---|---|
-| Adrian "Margins" Apple | Money | Unit economics, pricing, margin, CAC/LTV, burn |
+| Adrian Apple | Money | Unit economics, pricing, margin, CAC/LTV, burn |
 | Christine Curtain | Market | TAM, timing, "why now," moat, competition |
 | Dylan Duck | Execution | GTM, first 100 customers, team, shipping proof |
 | Emily Egg | Demand | Customer pain, evidence of want, retention, willingness to pay |
