@@ -30,7 +30,7 @@ Four sharks, four non-overlapping lenses: **money, market, execution, demand**. 
 
 ---
 
-## Shark 2 — Christian Curtain — the Market Shark
+## Shark 2 — Christine Curtain — the Market Shark
 
 **Lens / obsession:** Market & moat. Is this a real, growing market, why now, and why won't a bigger player crush you? TAM, timing, differentiation, defensibility.
 

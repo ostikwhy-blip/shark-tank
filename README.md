@@ -12,19 +12,17 @@
 
 ---
 
-## The 30 seconds before you keep scrolling
+## Why this exists
 
 You have an idea. Maybe a startup, maybe a feature, maybe a cold email you're about to send to someone important.
 
-Right now, the only feedback you get sounds like this:
+Right now, most of the feedback you get sounds like this:
 
 > "Oh nice, I think that's really cool!" 🙂
 
-That feedback is **worthless**. It's the feedback that lets bad ideas survive long enough to waste six months of your life.
+That's the kind of feedback that lets a weak idea survive far longer than it should.
 
-**Shark Tank** does the opposite. It sits your idea down in front of four investors who are paid to find the hole you can't see — and it does *not* say "cool." It asks the one question you've been quietly avoiding.
-
-Keep reading. In about 90 seconds you'll want this installed.
+**Shark Tank** does the opposite. It sits your idea down in front of four investors who exist to find the hole you can't see — and instead of "cool," they ask the one question you've been quietly avoiding.
 
 ---
 
@@ -35,7 +33,7 @@ Look at the picture again. Those four aren't decoration — each one owns a **di
 | | Shark | Obsession | The question that ruins your day |
 |---|---|---|---|
 | 🧮 | **Adrian "Margins" Apple** | The money | *"You said 'healthy margins.' Give me the number. Gross, not gut feeling."* |
-| 🌍 | **Christian Curtain** | The market | *"What stops a bigger player from copying you in a weekend?"* |
+| 🌍 | **Christine Curtain** | The market | *"What stops a bigger player from copying you in a weekend?"* |
 | 🚀 | **Dylan Duck** | The execution | *"Forget the vision — how do you get your first 100 customers? Name the channel."* |
 | ❤️‍🔥 | **Emily Egg** | The demand | *"Has anyone actually **paid** — or is the evidence so far just kind words?"* |
 
@@ -62,10 +60,10 @@ And finally the part that's worth more than the whole show — a written **deal 
 
 1. **Verdict tally** — who's in, who's out
 2. **Top weaknesses surfaced** — the real holes, ranked
-3. **The questions you couldn't answer** — the gaps you dodged (this section alone is worth the install)
+3. **The questions you couldn't answer** — the gaps you dodged or left unknown
 4. **Concrete next steps** — 3–5 moves that make your pitch fundable
 
-That third section is the one founders screenshot. It's the list of things you were *hoping* nobody would ask.
+That third section is usually the most useful: it's the list of things you were *hoping* nobody would ask.
 
 ---
 
@@ -125,7 +123,7 @@ Most "AI feedback" flatters you because agreeing is the path of least resistance
 - **Entertainment is the wrapper; rigor is the product.** The Shark Tank framing is what makes the harsh truth go down — but every question has to carry real analytical weight.
 - **It speaks your language** — the whole session and the memo come back in whatever language you pitch in.
 
-The show is fun. The deal memo is the reason you'll keep coming back.
+The show is the wrapper. The deal memo is the substance.
 
 ---
 
